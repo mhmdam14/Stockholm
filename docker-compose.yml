@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  stockholm:
+    build: .
+    image: stockholm:latest
+    container_name: stockholm
+    volumes:
+      - ./infection:/root/infection
+    command: ["./stockholm", "--help"]
